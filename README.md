@@ -33,7 +33,7 @@ A peer review identified improvements to the start interaction, 'Analyse again' 
 | M4 · Agentic workflows | [Agent control panel](04-agentic-workflows/agent-control-panel.md) | Proposed Level 2/ReAct design, stop conditions, structured tool output and human checkpoints |
 | M5 · Evals & guardrails | [Human evaluation rubric](05-evals/human-rubric.md) | Accuracy, evidence, uncertainty, actionability, safety gates and reviewer calibration |
 | M6 · Proving impact | [Impact metrics plan](06-impact/metrics-plan.md) | Goal, manual baseline, AI impact and health measures, pilot design and invest/fix/stop rules |
-| Final | [Presentation](final-presentation.html) | Integrated narrative across the six modules |
+| Final | [Presentation](https://tonycotgrave.github.io/juno-pm/final-presentation.html) | Integrated narrative across the six modules |
 
 ## Impact hypothesis and evidence status
 
